@@ -1,14 +1,11 @@
-<h1 align="center">
-  Hi there, I'm <span style="color:#9b5de5;">Shun Ping</span>
-</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Ong Shun Ping. Computer science student at NTU. Web apps and AI tools." width="100%">
+</picture>
 
 <p align="center">
   <b>Computer Science Undergraduate @ NTU</b><br/>
   <i>Full-stack • AI • Systems • Curious by default</i>
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&center=true&vCenter=true&width=480&lines=Computer+Science+Student;AI+%26+Software+Engineering;Building+things+that+actually+work" />
 </p>
 
 ---
@@ -23,12 +20,18 @@
 
 ## GitHub Analytics
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shunpingong&hide=stars,issues,prs&theme=shades-of-purple&show_icons=true&count_private=true&border_radius=12" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shunpingong&layout=compact&theme=shades-of-purple&hide_border=true&border_radius=12" height="160"/>
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=shunpingong&theme=dracula&no-frame=true&margin-w=10"/>
+  <a href="https://github.com/shunpingong">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=shunpingong&hide=stars,issues,prs&show_icons=true&count_private=true&hide_border=true&border_radius=12&bg_color=101816&title_color=7fc4a0&text_color=e8ecea&icon_color=7fc4a0">
+      <img alt="Shun Ping's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=shunpingong&hide=stars,issues,prs&show_icons=true&count_private=true&hide_border=true&border_radius=12&bg_color=e8ecea&title_color=2f6b4f&text_color=15201d&icon_color=2f6b4f" height="160">
+    </picture>
+  </a>
+  <a href="https://github.com/shunpingong?tab=repositories">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=shunpingong&layout=compact&hide_border=true&border_radius=12&bg_color=101816&title_color=7fc4a0&text_color=e8ecea">
+      <img alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shunpingong&layout=compact&hide_border=true&border_radius=12&bg_color=e8ecea&title_color=2f6b4f&text_color=15201d" height="160">
+    </picture>
+  </a>
 </p>
 
 ---
@@ -36,12 +39,18 @@
 ## Tech Stack
 <p align="center">
   <!-- Languages -->
-  <img src="https://skillicons.dev/icons?i=python,java,c,js,html,css,sql" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,java,c,js,html,css,sql&theme=dark">
+    <img alt="Languages" src="https://skillicons.dev/icons?i=python,java,c,js,html,css,sql&theme=light">
+  </picture>
 </p>
 
 <p align="center">
   <!-- Frameworks & Tools -->
-  <img src="https://skillicons.dev/icons?i=react,nodejs,fastapi,postgres,docker,git,github,vscode,jupyter" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nodejs,fastapi,postgres,docker,git,github,vscode,jupyter&theme=dark">
+    <img alt="Frameworks and tools" src="https://skillicons.dev/icons?i=react,nodejs,fastapi,postgres,docker,git,github,vscode,jupyter&theme=light">
+  </picture>
 </p>
 
 ---
@@ -53,20 +62,21 @@
 • Full-stack engineering
 • Writing clean, testable, scalable code
 ```
+
 ---
 
 ## Connect with me
 <p align="center">
   <a href="https://github.com/shunpingong">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img alt="GitHub" src="https://img.shields.io/badge/GitHub-15201d?style=for-the-badge&logo=github&logoColor=e8ecea"/>
   </a>
   <a href="https://www.linkedin.com/in/shunpingong/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-2f6b4f?style=for-the-badge&logo=linkedin&logoColor=e8ecea"/>
   </a>
   <a href="https://shunpingong.github.io/Portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=firefox&logoColor=white"/>
+    <img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-15201d?style=for-the-badge&logo=firefox&logoColor=e8ecea"/>
   </a>
   <a href="mailto:shunping23@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img alt="Email" src="https://img.shields.io/badge/Email-2f6b4f?style=for-the-badge&logo=gmail&logoColor=e8ecea"/>
   </a>
 </p>
