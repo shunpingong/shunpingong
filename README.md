@@ -22,8 +22,8 @@
 <p align="center">
   <a href="https://github.com/shunpingong">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=shunpingong&hide=stars,issues,prs&show_icons=true&count_private=true&hide_border=true&border_radius=12&bg_color=101816&title_color=7fc4a0&text_color=e8ecea&icon_color=7fc4a0">
-      <img alt="Shun Ping's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=shunpingong&hide=stars,issues,prs&show_icons=true&count_private=true&hide_border=true&border_radius=12&bg_color=e8ecea&title_color=2f6b4f&text_color=15201d&icon_color=2f6b4f" height="160">
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=shunpingong&hide=stars%2Cissues%2Cprs&show_icons=true&count_private=true&hide_border=true&border_radius=12&bg_color=101816&title_color=7fc4a0&text_color=e8ecea&icon_color=7fc4a0">
+      <img alt="Shun Ping's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=shunpingong&hide=stars%2Cissues%2Cprs&show_icons=true&count_private=true&hide_border=true&border_radius=12&bg_color=e8ecea&title_color=2f6b4f&text_color=15201d&icon_color=2f6b4f" height="160">
     </picture>
   </a>
   <a href="https://github.com/shunpingong?tab=repositories">
@@ -40,16 +40,16 @@
 <p align="center">
   <!-- Languages -->
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,java,c,js,html,css,sql&theme=dark">
-    <img alt="Languages" src="https://skillicons.dev/icons?i=python,java,c,js,html,css,sql&theme=light">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cjava%2Cc%2Cjs%2Chtml%2Ccss%2Csql&theme=dark">
+    <img alt="Languages" src="https://skillicons.dev/icons?i=python%2Cjava%2Cc%2Cjs%2Chtml%2Ccss%2Csql&theme=light">
   </picture>
 </p>
 
 <p align="center">
   <!-- Frameworks & Tools -->
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nodejs,fastapi,postgres,docker,git,github,vscode,jupyter&theme=dark">
-    <img alt="Frameworks and tools" src="https://skillicons.dev/icons?i=react,nodejs,fastapi,postgres,docker,git,github,vscode,jupyter&theme=light">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cnodejs%2Cfastapi%2Cpostgres%2Cdocker%2Cgit%2Cgithub%2Cvscode%2Cjupyter&theme=dark">
+    <img alt="Frameworks and tools" src="https://skillicons.dev/icons?i=react%2Cnodejs%2Cfastapi%2Cpostgres%2Cdocker%2Cgit%2Cgithub%2Cvscode%2Cjupyter&theme=light">
   </picture>
 </p>
 
