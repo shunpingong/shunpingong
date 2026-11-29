@@ -1,72 +1,34 @@
-<h1 align="center">
-  Hi there, I'm <span style="color:#9b5de5;">Shun Ping</span>
-</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Ong Shun Ping. Computer science student at NTU. Web apps and AI tools." width="100%">
+</picture>
 
-<p align="center">
-  <b>Computer Science Undergraduate @ NTU</b><br/>
-  <i>Full-stack • AI • Systems • Curious by default</i>
-</p>
+I'm a computer science student at NTU in my penultimate year. I build web products and the AI tooling around them. My two internships at HTX covered dashboards, web scrapers and LLM chatbots.
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&center=true&vCenter=true&width=480&lines=Computer+Science+Student;AI+%26+Software+Engineering;Building+things+that+actually+work" />
-</p>
+**[Portfolio](https://shunpingong.github.io/Portfolio/)** · **[LinkedIn](https://www.linkedin.com/in/shunpingong/)** · **[Email](mailto:shunping23@gmail.com)**
 
----
+## Selected projects
 
-## About Me
-- Computer Science student at **Nanyang Technological University (NTU)**
-- Interested in **AI, LLMs, backend systems & full-stack development**
-- Currently building projects with **FastAPI, React, PostgreSQL & AI**
-- Always learning, always iterating
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [ParkWhere](https://github.com/shunpingong/ParkWhere) | Finds car parks near a destination from real-time availability data. [Live site](https://park-where-fy34.vercel.app/) | React, Node.js, Firebase |
+| [PayTok](https://github.com/shunpingong/PayTok) | Bankless payments through agent networks, made for the 2024 TikTok TechJam. [Live site](https://paytok-orcin.vercel.app/) | React, Node.js, Gmail OAuth, MongoDB |
+| [SummarizeMe](https://github.com/shunpingong/SummarizeMe) | An AI summariser on Telegram. | Python, Telegram bot API, Google generative AI |
+| [CampManagement](https://github.com/shunpingong/CampManagement) | A campsite booking system built around SOLID principles. | Java |
+| [HDB resale price](https://github.com/shunpingong/SC1015-Project) | Predicts HDB resale prices and ranks which factors matter most. | Python, regression models |
 
----
+## Experience
 
-## GitHub Analytics
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shunpingong&hide=stars,issues,prs&theme=shades-of-purple&show_icons=true&count_private=true&border_radius=12" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shunpingong&layout=compact&theme=shades-of-purple&hide_border=true&border_radius=12" height="160"/>
-</p>
+- **Software engineer intern, HTX** (Jun – Aug 2025). Full-stack dashboard with React, FastAPI and PostgreSQL, containerised with Docker, with RabbitMQ for async tasks. Explored OCR and vision-language models.
+- **Cyber analytics intern, HTX** (May – Dec 2024). AI chatbots with Selenium and LLMs, web scrapers, and a React and Flask app for real-time data.
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=shunpingong&theme=dracula&no-frame=true&margin-w=10"/>
-</p>
+## Tools
 
----
+- **Languages:** Python, Java, JavaScript, SQL
+- **Web:** React, Node.js, FastAPI, Flask
+- **Data:** PostgreSQL, MongoDB, Firebase, SQLite
+- **Tooling:** Git, Docker, RabbitMQ, Selenium
 
-## Tech Stack
-<p align="center">
-  <!-- Languages -->
-  <img src="https://skillicons.dev/icons?i=python,java,c,js,html,css,sql" />
-</p>
+## Currently
 
-<p align="center">
-  <!-- Frameworks & Tools -->
-  <img src="https://skillicons.dev/icons?i=react,nodejs,fastapi,postgres,docker,git,github,vscode,jupyter" />
-</p>
-
----
-
-## Current Focus
-```text
-• AI / LLM pipelines
-• Backend systems
-• Full-stack engineering
-• Writing clean, testable, scalable code
-```
----
-
-## Connect with me
-<p align="center">
-  <a href="https://github.com/shunpingong">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/shunpingong/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://shunpingong.github.io/Portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=firefox&logoColor=white"/>
-  </a>
-  <a href="mailto:shunping23@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
+Working on AI and LLM pipelines, backend systems and full-stack projects with FastAPI, React and PostgreSQL.
