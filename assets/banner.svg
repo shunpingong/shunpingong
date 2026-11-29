@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="t d">
   <title id="t">Ong Shun Ping</title>
-  <desc id="d">Computer science student at NTU. Web apps and AI tools.</desc>
+  <desc id="d">AI @ TikTok. Agents, evals and guardrails.</desc>
   <defs>
     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6f9f7"/><stop offset="1" stop-color="#dde8e2"/></linearGradient>
     <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ffffff" stop-opacity=".95"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
@@ -34,7 +34,7 @@
   </g>
   <g class="in">
     <text class="name" x="60" y="160">Ong Shun Ping</text>
-    <text class="sub" x="64" y="208">Computer science student at NTU. Web apps and AI tools.</text>
-    <text class="tag" x="64" y="258">Software engineer intern, HTX, 2025</text>
+    <text class="sub" x="64" y="208">AI @ TikTok. Agents, evals and guardrails.</text>
+    <text class="tag" x="64" y="258">Computer science, NTU. Previously at HTX.</text>
   </g>
 </svg>
