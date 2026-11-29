@@ -1,16 +1,16 @@
-<img src="assets/banner.svg" alt="Ong Shun Ping. Computer science student at NTU. Web apps and AI tools." width="100%">
+<img src="assets/banner.svg" alt="Ong Shun Ping. AI @ TikTok. Agents, evals and guardrails." width="100%">
 
 <p align="center">
-  <b>Computer Science Undergraduate @ NTU</b><br/>
-  <i>Full-stack • AI • Systems • Curious by default</i>
+  <b>AI @ TikTok • Computer Science, NTU</b><br/>
+  <i>Multi-agent systems • Evals • Guardrails • Full-stack</i>
 </p>
 
 ---
 
 ## About Me
-- Computer Science student at **Nanyang Technological University (NTU)**
-- Interested in **AI, LLMs, backend systems & full-stack development**
-- Currently building projects with **FastAPI, React, PostgreSQL & AI**
+- **AI @ TikTok**: multi-agent LLM systems, model evaluation and guardrails
+- Computer Science at **Nanyang Technological University (NTU)**, with a semester exchange at **HKU**
+- Previously at **HTX**: full-stack apps and VLM pipelines
 - Always learning, always iterating
 
 ---
@@ -30,22 +30,22 @@
 ## Tech Stack
 <p align="center">
   <!-- Languages -->
-  <img alt="Languages" src="https://skillicons.dev/icons?i=python%2Cjava%2Cc%2Cjs%2Chtml%2Ccss%2Csql&theme=light">
+  <img alt="Languages" src="https://skillicons.dev/icons?i=python%2Cjava%2Cc%2Cjs%2Cts%2Chtml%2Ccss&theme=light">
 </p>
 
 <p align="center">
   <!-- Frameworks & Tools -->
-  <img alt="Frameworks and tools" src="https://skillicons.dev/icons?i=react%2Cnodejs%2Cfastapi%2Cpostgres%2Cdocker%2Cgit%2Cgithub%2Cvscode%2Cjupyter&theme=light">
+  <img alt="Frameworks and tools" src="https://skillicons.dev/icons?i=pytorch%2Cfastapi%2Creact%2Cpostgres%2Cmongodb%2Cdocker%2Cgit%2Cgithubactions%2Caws%2Cgcp%2Cvscode&theme=light">
 </p>
 
 ---
 
 ## Current Focus
 ```text
-• AI / LLM pipelines
-• Backend systems
-• Full-stack engineering
-• Writing clean, testable, scalable code
+• Multi-agent orchestration (MCP, LangGraph)
+• LLM evaluation and guardrails
+• RAG and prompt-cache optimisation
+• Full-stack: FastAPI, React, PostgreSQL
 ```
 
 ---
